@@ -1,0 +1,6 @@
+{
+  "name": "CacaoBloom",
+  "description": "Luxury handcrafted chocolate-dipped fruit and nut confectionery storefront with UPI payment verification and a separate private owner dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
